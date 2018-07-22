@@ -4,5 +4,5 @@
 * Design MSSQL database
 
 * Design VS to SQL 
-* Design File gathering 
+* [Design File Gathering](https://github.com/Beamr9013/Duplicate-File-Finder/wiki/Design-File-Gatherin)
 
